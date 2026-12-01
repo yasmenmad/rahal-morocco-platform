@@ -1,0 +1,1037 @@
+{
+ "marrakech": {
+  "hue": "#B84A27",
+  "stay": [
+   120,
+   380,
+   800,
+   1800,
+   5500
+  ],
+  "food": [
+   35,
+   90,
+   280
+  ],
+  "move": [
+   20,
+   80,
+   450
+  ],
+  "act": [
+   [
+    "Bahia Palace",
+    70
+   ],
+   [
+    "Saadian Tombs",
+    70
+   ],
+   [
+    "Jardin Majorelle",
+    150
+   ],
+   [
+    "Ben Youssef Madrasa",
+    50
+   ],
+   [
+    "Traditional hammam",
+    150
+   ],
+   [
+    "Ourika Valley day trip",
+    250
+   ]
+  ],
+  "menu": [
+   [
+    "Harira soup",
+    15
+   ],
+   [
+    "Mint tea & msemen",
+    22
+   ],
+   [
+    "Lamb tagine",
+    80
+   ],
+   [
+    "Tanjia Marrakchia",
+    95
+   ],
+   [
+    "Chicken pastilla",
+    120
+   ],
+   [
+    "Royal couscous set menu",
+    280
+   ]
+  ],
+  "shop": [
+   [
+    "Argan oil 250 ml",
+    120,
+    220
+   ],
+   [
+    "Leather babouches",
+    120,
+    250
+   ],
+   [
+    "Clay tagine pot",
+    80,
+    200
+   ],
+   [
+    "Berber rug (small)",
+    900,
+    2500
+   ]
+  ]
+ },
+ "chefchaouen": {
+  "hue": "#0E7490",
+  "stay": [
+   90,
+   250,
+   550,
+   1100,
+   2200
+  ],
+  "food": [
+   30,
+   70,
+   180
+  ],
+  "move": [
+   10,
+   30,
+   350
+  ],
+  "act": [
+   [
+    "Kasbah museum",
+    60
+   ],
+   [
+    "Ras El Maa waterfall walk",
+    0
+   ],
+   [
+    "Spanish Mosque sunset hike",
+    0
+   ],
+   [
+    "Akchour waterfalls day trip",
+    150
+   ],
+   [
+    "Weaving workshop",
+    80
+   ]
+  ],
+  "menu": [
+   [
+    "Bissara",
+    12
+   ],
+   [
+    "Goat cheese & bread",
+    25
+   ],
+   [
+    "Vegetable tagine",
+    60
+   ],
+   [
+    "Rif chicken tagine",
+    75
+   ],
+   [
+    "Lamb with prunes",
+    95
+   ],
+   [
+    "Chef tasting menu",
+    180
+   ]
+  ],
+  "shop": [
+   [
+    "Wool blanket",
+    150,
+    350
+   ],
+   [
+    "Rif goat cheese 500 g",
+    30,
+    60
+   ],
+   [
+    "Hand-painted pottery",
+    60,
+    150
+   ],
+   [
+    "Handwoven djellaba",
+    300,
+    600
+   ]
+  ]
+ },
+ "essaouira": {
+  "hue": "#0F766E",
+  "stay": [
+   100,
+   300,
+   650,
+   1500,
+   3500
+  ],
+  "food": [
+   40,
+   100,
+   250
+  ],
+  "move": [
+   10,
+   40,
+   350
+  ],
+  "act": [
+   [
+    "Skala du Port ramparts",
+    20
+   ],
+   [
+    "Skala de la Ville",
+    20
+   ],
+   [
+    "Surf or kite lesson",
+    350
+   ],
+   [
+    "Sidi Kaouki day trip",
+    150
+   ],
+   [
+    "Argan cooperative visit",
+    0
+   ],
+   [
+    "Camel ride on the beach",
+    200
+   ]
+  ],
+  "menu": [
+   [
+    "Grilled sardines",
+    40
+   ],
+   [
+    "Fish tagine",
+    80
+   ],
+   [
+    "Seafood platter at the port",
+    120
+   ],
+   [
+    "Grilled sea bream",
+    150
+   ],
+   [
+    "Lobster plate",
+    280
+   ],
+   [
+    "Chef seafood tasting",
+    350
+   ]
+  ],
+  "shop": [
+   [
+    "Argan oil 250 ml",
+    100,
+    200
+   ],
+   [
+    "Thuya wood box",
+    60,
+    250
+   ],
+   [
+    "Gnawa krakeb castanets",
+    150,
+    400
+   ],
+   [
+    "Cotton beach scarf",
+    50,
+    120
+   ]
+  ]
+ },
+ "fes": {
+  "hue": "#92400E",
+  "stay": [
+   100,
+   280,
+   650,
+   1500,
+   4000
+  ],
+  "food": [
+   30,
+   85,
+   260
+  ],
+  "move": [
+   10,
+   40,
+   400
+  ],
+  "act": [
+   [
+    "Bou Inania Medersa",
+    20
+   ],
+   [
+    "Chouara tannery terrace (tip)",
+    20
+   ],
+   [
+    "Al Attarine Medersa",
+    20
+   ],
+   [
+    "Nejjarine Museum",
+    20
+   ],
+   [
+    "Official medina guide, 3h",
+    300
+   ],
+   [
+    "Volubilis day trip",
+    250
+   ],
+   [
+    "Traditional hammam",
+    100
+   ]
+  ],
+  "menu": [
+   [
+    "Snail soup",
+    10
+   ],
+   [
+    "Harira & dates",
+    18
+   ],
+   [
+    "Kefta tagine",
+    60
+   ],
+   [
+    "Rfissa",
+    75
+   ],
+   [
+    "Pastilla Fassia",
+    90
+   ],
+   [
+    "Fassi royal banquet",
+    260
+   ]
+  ],
+  "shop": [
+   [
+    "Leather bag",
+    300,
+    700
+   ],
+   [
+    "Fes blue ceramics",
+    80,
+    300
+   ],
+   [
+    "Brass lantern",
+    150,
+    400
+   ],
+   [
+    "Leather babouches",
+    100,
+    200
+   ]
+  ]
+ },
+ "rabat": {
+  "hue": "#166534",
+  "stay": [
+   150,
+   450,
+   900,
+   2000,
+   5000
+  ],
+  "food": [
+   35,
+   100,
+   300
+  ],
+  "move": [
+   8,
+   40,
+   450
+  ],
+  "act": [
+   [
+    "Kasbah des Oudayas",
+    0
+   ],
+   [
+    "Hassan Tower",
+    0
+   ],
+   [
+    "Mausoleum of Mohammed V",
+    0
+   ],
+   [
+    "Chellah necropolis",
+    70
+   ],
+   [
+    "Mohammed VI Museum",
+    60
+   ],
+   [
+    "Bouregreg boat crossing",
+    10
+   ]
+  ],
+  "menu": [
+   [
+    "Bissara",
+    10
+   ],
+   [
+    "Msemen & mint tea",
+    20
+   ],
+   [
+    "Sardine plate",
+    70
+   ],
+   [
+    "Fish tagine",
+    110
+   ],
+   [
+    "Seafood pastilla",
+    130
+   ],
+   [
+    "Tasting menu",
+    300
+   ]
+  ],
+  "shop": [
+   [
+    "Rabat wool rug",
+    600,
+    2000
+   ],
+   [
+    "Sale pottery",
+    60,
+    200
+   ],
+   [
+    "Leather pouf",
+    150,
+    350
+   ],
+   [
+    "Argan oil 250 ml",
+    120,
+    220
+   ]
+  ]
+ },
+ "tanger": {
+  "hue": "#1D4ED8",
+  "stay": [
+   130,
+   400,
+   800,
+   1800,
+   4500
+  ],
+  "food": [
+   35,
+   95,
+   280
+  ],
+  "move": [
+   10,
+   40,
+   400
+  ],
+  "act": [
+   [
+    "Kasbah museum (Dar el Makhzen)",
+    20
+   ],
+   [
+    "Caves of Hercules",
+    60
+   ],
+   [
+    "Cap Spartel lighthouse",
+    0
+   ],
+   [
+    "American Legation Museum",
+    0
+   ],
+   [
+    "Cap Malabata coast taxi tour",
+    200
+   ]
+  ],
+  "menu": [
+   [
+    "Bissara",
+    10
+   ],
+   [
+    "Calamari sandwich",
+    30
+   ],
+   [
+    "Grilled fish by weight",
+    90
+   ],
+   [
+    "Fish pastilla",
+    95
+   ],
+   [
+    "Seafood tagine",
+    130
+   ],
+   [
+    "Chef seafood menu",
+    280
+   ]
+  ],
+  "shop": [
+   [
+    "Spice mix 250 g",
+    40,
+    120
+   ],
+   [
+    "Silk scarf",
+    100,
+    300
+   ],
+   [
+    "Leather slippers",
+    120,
+    280
+   ],
+   [
+    "Ceramic bowl set",
+    80,
+    200
+   ]
+  ]
+ },
+ "casablanca": {
+  "hue": "#475569",
+  "stay": [
+   180,
+   550,
+   1100,
+   2400,
+   6000
+  ],
+  "food": [
+   40,
+   110,
+   350
+  ],
+  "move": [
+   8,
+   50,
+   500
+  ],
+  "act": [
+   [
+    "Hassan II Mosque guided tour",
+    140
+   ],
+   [
+    "Habous quarter walk",
+    0
+   ],
+   [
+    "Corniche Ain Diab",
+    0
+   ],
+   [
+    "Museum of Moroccan Judaism",
+    50
+   ],
+   [
+    "Old Medina & Sqala fort",
+    10
+   ]
+  ],
+  "menu": [
+   [
+    "Msemen & tea",
+    20
+   ],
+   [
+    "Sardines",
+    60
+   ],
+   [
+    "Chicken tagine",
+    85
+   ],
+   [
+    "Fish tagine",
+    120
+   ],
+   [
+    "Seafood pastilla",
+    150
+   ],
+   [
+    "Gastronomic tasting menu",
+    350
+   ]
+  ],
+  "shop": [
+   [
+    "Habous pastries 1 kg",
+    60,
+    150
+   ],
+   [
+    "Argan oil 250 ml",
+    120,
+    220
+   ],
+   [
+    "Leather jacket",
+    600,
+    1500
+   ],
+   [
+    "Ceramic tagine",
+    90,
+    250
+   ]
+  ]
+ },
+ "agadir": {
+  "hue": "#0369A1",
+  "stay": [
+   120,
+   380,
+   800,
+   1800,
+   4800
+  ],
+  "food": [
+   35,
+   95,
+   260
+  ],
+  "move": [
+   10,
+   40,
+   400
+  ],
+  "act": [
+   [
+    "Kasbah Oufella viewpoint",
+    0
+   ],
+   [
+    "Souk El Had",
+    0
+   ],
+   [
+    "Beach & corniche",
+    0
+   ],
+   [
+    "Crocodile Park",
+    100
+   ],
+   [
+    "Paradise Valley day trip",
+    250
+   ],
+   [
+    "Surf lesson at Taghazout",
+    350
+   ]
+  ],
+  "menu": [
+   [
+    "Harira",
+    15
+   ],
+   [
+    "Grilled sardines",
+    40
+   ],
+   [
+    "Lamb tagine",
+    80
+   ],
+   [
+    "Grilled fish platter",
+    100
+   ],
+   [
+    "Seafood platter",
+    180
+   ],
+   [
+    "Chef menu",
+    260
+   ]
+  ],
+  "shop": [
+   [
+    "Argan oil 250 ml",
+    100,
+    200
+   ],
+   [
+    "Spices at Souk El Had",
+    30,
+    100
+   ],
+   [
+    "Amlou jar",
+    40,
+    80
+   ],
+   [
+    "Leather bag",
+    200,
+    450
+   ]
+  ]
+ },
+ "ouarzazate": {
+  "hue": "#C2410C",
+  "stay": [
+   100,
+   280,
+   600,
+   1400,
+   3200
+  ],
+  "food": [
+   30,
+   80,
+   220
+  ],
+  "move": [
+   10,
+   40,
+   500
+  ],
+  "act": [
+   [
+    "Kasbah Taourirt",
+    30
+   ],
+   [
+    "Ait Benhaddou ksar",
+    20
+   ],
+   [
+    "Atlas Film Studios",
+    60
+   ],
+   [
+    "Fint oasis 4x4",
+    350
+   ],
+   [
+    "Draa Valley 4x4 day",
+    600
+   ]
+  ],
+  "menu": [
+   [
+    "Mint tea & bread",
+    15
+   ],
+   [
+    "Berber omelette",
+    30
+   ],
+   [
+    "Lamb tagine",
+    85
+   ],
+   [
+    "Tangia",
+    100
+   ],
+   [
+    "Couscous seven vegetables",
+    120
+   ],
+   [
+    "Desert dinner menu",
+    220
+   ]
+  ],
+  "shop": [
+   [
+    "Berber rug",
+    800,
+    3000
+   ],
+   [
+    "Saffron 1 g",
+    25,
+    60
+   ],
+   [
+    "Silver jewelry",
+    200,
+    800
+   ],
+   [
+    "Argan oil 250 ml",
+    100,
+    200
+   ]
+  ]
+ },
+ "meknes": {
+  "hue": "#7C2D12",
+  "stay": [
+   90,
+   250,
+   550,
+   1200,
+   2800
+  ],
+  "food": [
+   30,
+   70,
+   200
+  ],
+  "move": [
+   8,
+   30,
+   350
+  ],
+  "act": [
+   [
+    "Bab Mansour gate",
+    0
+   ],
+   [
+    "Heri es-Souani granaries",
+    20
+   ],
+   [
+    "Moulay Ismail mausoleum",
+    0
+   ],
+   [
+    "Bou Inania Medersa",
+    20
+   ],
+   [
+    "Volubilis day trip",
+    250
+   ]
+  ],
+  "menu": [
+   [
+    "Bissara",
+    10
+   ],
+   [
+    "Harira",
+    15
+   ],
+   [
+    "Brochettes",
+    40
+   ],
+   [
+    "Lamb tagine",
+    65
+   ],
+   [
+    "Pigeon pastilla",
+    90
+   ],
+   [
+    "Meknes banquet menu",
+    200
+   ]
+  ],
+  "shop": [
+   [
+    "Damascene metalwork",
+    100,
+    500
+   ],
+   [
+    "Olives 1 kg",
+    20,
+    50
+   ],
+   [
+    "Meknes ceramics",
+    60,
+    200
+   ],
+   [
+    "Leather pouch",
+    80,
+    200
+   ]
+  ]
+ },
+ "kenitra": {
+  "hue": "#0F766E",
+  "stay": [
+   120,
+   360,
+   680,
+   1150,
+   2400
+  ],
+  "food": [
+   24,
+   62,
+   115
+  ],
+  "move": [
+   12,
+   42,
+   320
+  ],
+  "act": [
+   [
+    "Kasbah of Mehdia 12th-century fortress and Sebou estuary sunset view",
+    0
+   ],
+   [
+    "Lac Sidi Boughaba Nature Reserve birdwatching walk (Ramsar wetland site)",
+    0
+   ],
+   [
+    "Mehdia Beach surfing session (birthplace of Moroccan surfing, board & suit)",
+    75
+   ],
+   [
+    "Fresh Atlantic sardine & calamari plancha feast at Port de Pêche",
+    55
+   ],
+   [
+    "Al Boraq High-Speed Train excursion to Tangier (300 km/h, 50 min ride)",
+    140
+   ],
+   [
+    "Scenic Sebou River boat crossing and corniche palm promenade",
+    20
+   ],
+   [
+    "Souk Khabazate traditional market food walk, spices & Moroccan pastries",
+    25
+   ],
+   [
+    "Sunset mint tea & crêpes at Café Le Continental Mehdia panoramic terrace",
+    30
+   ]
+  ],
+  "menu": [
+   [
+    "Fresh Sardine & Calamari Plancha at Port de Pêche",
+    45
+   ],
+   [
+    "Bocadillo Thon Harissa & Frites (Souk Khabazate)",
+    18
+   ],
+   [
+    "Mehdia Fisherman Tajine with Atlantic Sole",
+    65
+   ],
+   [
+    "Traditional Beldi Breakfast: Harcha, Msemen, Amlou & Eggs",
+    28
+   ],
+   [
+    "Seafood Paella Royal (Le Continental Mehdia)",
+    110
+   ],
+   [
+    "Grilled Kefta Skewers with Gharb Cumin & Harira",
+    35
+   ],
+   [
+    "Fresh Orange-Carrot Gharb Juice & Mint Tea",
+    12
+   ]
+  ],
+  "shop": [
+   [
+    "Fresh Sardines from the morning boat haul (1 kg)",
+    15,
+    25
+   ],
+   [
+    "Traditional Msemen or Harcha freshly griddled",
+    2,
+    4
+   ],
+   [
+    "Sweet Gharb Oranges & Clementines (1 kg)",
+    5,
+    9
+   ],
+   [
+    "Handmade Coastal Pottery & Tagine clay pot",
+    25,
+    75
+   ],
+   [
+    "Surf Wax & accessories (Mehdia Surf Shop)",
+    35,
+    90
+   ]
+  ]
+ }
+}

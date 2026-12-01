@@ -1,0 +1,1202 @@
+[
+ [
+  "Highlights",
+  "À ne pas manquer",
+  "أبرز المعالم"
+ ],
+ [
+  "Free",
+  "Gratuit",
+  "مجاناً"
+ ],
+ [
+  "Morocco, safely explored",
+  "Le Maroc en toute sécurité",
+  "المغرب باستكشاف آمن"
+ ],
+ [
+  "More",
+  "Plus",
+  "المزيد"
+ ],
+ [
+  "Language",
+  "Langue",
+  "اللغة"
+ ],
+ [
+  "Theme",
+  "Thème",
+  "المظهر"
+ ],
+ [
+  "Report",
+  "Signaler",
+  "إبلاغ"
+ ],
+ [
+  "Mode",
+  "Mode",
+  "الوضع"
+ ],
+ [
+  "Radar",
+  "Radar",
+  "الرادار"
+ ],
+ [
+  "Map",
+  "Carte",
+  "الخريطة"
+ ],
+ [
+  "Planner",
+  "Planificateur",
+  "المخطط"
+ ],
+ [
+  "Pass",
+  "Pass",
+  "التصريح"
+ ],
+ [
+  "Crew",
+  "Équipe",
+  "الرفاق"
+ ],
+ [
+  "SOS",
+  "SOS",
+  "نجدة"
+ ],
+ [
+  "Night",
+  "Nuit",
+  "ليل"
+ ],
+ [
+  "Day",
+  "Jour",
+  "يوم"
+ ],
+ [
+  "Days",
+  "Jours",
+  "أيام"
+ ],
+ [
+  "Safe Corridor",
+  "Corridor sûr",
+  "ممر آمن"
+ ],
+ [
+  "Active Alert",
+  "Alerte active",
+  "تنبيه نشط"
+ ],
+ [
+  "Safe",
+  "Sûr",
+  "آمن"
+ ],
+ [
+  "Caution",
+  "Prudence",
+  "حذر"
+ ],
+ [
+  "Alert",
+  "Alerte",
+  "تنبيه"
+ ],
+ [
+  "Suspect",
+  "Suspect",
+  "مشبوه"
+ ],
+ [
+  "Verified",
+  "Vérifié",
+  "موثّق"
+ ],
+ [
+  "Open now",
+  "Ouvert",
+  "مفتوح الآن"
+ ],
+ [
+  "Active 24/7",
+  "Actif 24h/24",
+  "نشط 24/7"
+ ],
+ [
+  "Patrolled",
+  "Patrouillé",
+  "مؤمَّن بدوريات"
+ ],
+ [
+  "Serenity Index",
+  "Indice de sérénité",
+  "مؤشر الطمأنينة"
+ ],
+ [
+  "Proximity Radar",
+  "Radar de proximité",
+  "رادار القرب"
+ ],
+ [
+  "Telemetry",
+  "Télémétrie",
+  "القياس الميداني"
+ ],
+ [
+  "Cartography",
+  "Cartographie",
+  "الخرائط"
+ ],
+ [
+  "Allocator",
+  "Répartiteur",
+  "الموزّع"
+ ],
+ [
+  "Credentials",
+  "Accréditations",
+  "الاعتماد"
+ ],
+ [
+  "Community",
+  "Communauté",
+  "المجتمع"
+ ],
+ [
+  "Dispatch",
+  "Urgences",
+  "الطوارئ"
+ ],
+ [
+  "Marrakech",
+  "Marrakech",
+  "مراكش"
+ ],
+ [
+  "Chefchaouen",
+  "Chefchaouen",
+  "شفشاون"
+ ],
+ [
+  "Essaouira",
+  "Essaouira",
+  "الصويرة"
+ ],
+ [
+  "Fes",
+  "Fès",
+  "فاس"
+ ],
+ [
+  "Rabat",
+  "Rabat",
+  "الرباط"
+ ],
+ [
+  "Tangier",
+  "Tanger",
+  "طنجة"
+ ],
+ [
+  "Casablanca",
+  "Casablanca",
+  "الدار البيضاء"
+ ],
+ [
+  "Agadir",
+  "Agadir",
+  "أكادير"
+ ],
+ [
+  "Ouarzazate",
+  "Ouarzazate",
+  "ورزازات"
+ ],
+ [
+  "Meknes",
+  "Meknès",
+  "مكناس"
+ ],
+ [
+  "Budget planner",
+  "Planificateur de budget",
+  "مخطط الميزانية"
+ ],
+ [
+  "Dynamic Day Planner",
+  "Planificateur dynamique",
+  "مخطط الأيام الذكي"
+ ],
+ [
+  "Travelers",
+  "Voyageurs",
+  "المسافرون"
+ ],
+ [
+  "Stay",
+  "Hébergement",
+  "الإقامة"
+ ],
+ [
+  "Stays",
+  "Hébergements",
+  "الإقامات"
+ ],
+ [
+  "Food",
+  "Repas",
+  "الطعام"
+ ],
+ [
+  "Transit",
+  "Transport",
+  "التنقل"
+ ],
+ [
+  "Visits",
+  "Visites",
+  "الزيارات"
+ ],
+ [
+  "Left to spend",
+  "Reste à dépenser",
+  "المتبقي للإنفاق"
+ ],
+ [
+  "Where the money goes",
+  "Où va l'argent",
+  "أين تذهب الأموال"
+ ],
+ [
+  "You can still afford",
+  "Vous pouvez encore",
+  "ما زال بإمكانك"
+ ],
+ [
+  "Day-by-day plan",
+  "Plan jour par jour",
+  "الخطة اليومية"
+ ],
+ [
+  "Morning",
+  "Matin",
+  "صباحاً"
+ ],
+ [
+  "Lunch",
+  "Déjeuner",
+  "الغداء"
+ ],
+ [
+  "Afternoon",
+  "Après-midi",
+  "بعد الظهر"
+ ],
+ [
+  "Dinner",
+  "Dîner",
+  "العشاء"
+ ],
+ [
+  "Tip",
+  "Astuce",
+  "نصيحة"
+ ],
+ [
+  "MAD",
+  "MAD",
+  "درهم"
+ ],
+ [
+  "per person",
+  "par personne",
+  "للفرد"
+ ],
+ [
+  "left",
+  "reste",
+  "المتبقي"
+ ],
+ [
+  "Spent",
+  "Dépensé",
+  "المصروف"
+ ],
+ [
+  "of",
+  "sur",
+  "من"
+ ],
+ [
+  "Balanced",
+  "Équilibré",
+  "متوازن"
+ ],
+ [
+  "Boutique",
+  "Boutique",
+  "بوتيك"
+ ],
+ [
+  "Budget",
+  "Économique",
+  "اقتصادي"
+ ],
+ [
+  "Menu",
+  "Menu",
+  "القائمة"
+ ],
+ [
+  "Shop",
+  "Achats",
+  "التسوق"
+ ],
+ [
+  "Basket",
+  "Panier",
+  "السلة"
+ ],
+ [
+  "Local menu & prices",
+  "Menu et prix locaux",
+  "القائمة والأسعار المحلية"
+ ],
+ [
+  "Local tips",
+  "Conseils locaux",
+  "نصائح محلية"
+ ],
+ [
+  "Best season",
+  "Meilleure saison",
+  "أفضل موسم"
+ ],
+ [
+  "Languages",
+  "Langues",
+  "اللغات"
+ ],
+ [
+  "from",
+  "dès",
+  "ابتداءً من"
+ ],
+ [
+  "Priority SOS",
+  "SOS prioritaire",
+  "نجدة عاجلة"
+ ],
+ [
+  "Hold 3.0 sec",
+  "Maintenir 3,0 s",
+  "اضغط 3.0 ثوانٍ"
+ ],
+ [
+  "Official Emergency Lines",
+  "Numéros d'urgence officiels",
+  "أرقام الطوارئ الرسمية"
+ ],
+ [
+  "Police Secours",
+  "Police secours",
+  "الشرطة"
+ ],
+ [
+  "Protection Civile",
+  "Protection civile",
+  "الحماية المدنية"
+ ],
+ [
+  "SAMU Medical Assistance",
+  "SAMU assistance médicale",
+  "الإسعاف الطبي"
+ ],
+ [
+  "Gendarmerie Royale",
+  "Gendarmerie royale",
+  "الدرك الملكي"
+ ],
+ [
+  "Generate phrase",
+  "Générer la phrase",
+  "توليد العبارة"
+ ],
+ [
+  "Shukran = thank you",
+  "Shukran = merci",
+  "شكراً = شكرًا لك"
+ ],
+ [
+  "TARGA Cooperatives",
+  "Coopératives TARGA",
+  "تعاونيات تارگا"
+ ],
+ [
+  "Crafts",
+  "Artisanat",
+  "الحرف"
+ ],
+ [
+  "Culture",
+  "Culture",
+  "الثقافة"
+ ],
+ [
+  "Hiking",
+  "Randonnée",
+  "المشي"
+ ],
+ [
+  "Photography",
+  "Photographie",
+  "التصوير"
+ ],
+ [
+  "Nightlife",
+  "Vie nocturne",
+  "الحياة الليلية"
+ ],
+ [
+  "Wellness",
+  "Bien-être",
+  "العافية"
+ ],
+ [
+  "Desert",
+  "Désert",
+  "الصحراء"
+ ],
+ [
+  "Surf",
+  "Surf",
+  "ركوب الأمواج"
+ ],
+ [
+  "Teams",
+  "Équipes",
+  "فرق"
+ ],
+ [
+  "Team",
+  "Équipe",
+  "فريق"
+ ],
+ [
+  "Duo",
+  "Duo",
+  "ثنائي"
+ ],
+ [
+  "Match",
+  "Affinité",
+  "توافق"
+ ],
+ [
+  "Connect",
+  "Contacter",
+  "تواصل"
+ ],
+ [
+  "Post",
+  "Publier",
+  "نشر"
+ ],
+ [
+  "Feed",
+  "Fil",
+  "المنشورات"
+ ],
+ [
+  "Cancel",
+  "Annuler",
+  "إلغاء"
+ ],
+ [
+  "Acknowledge",
+  "Compris",
+  "حسناً"
+ ],
+ [
+  "Cities & QR Pass",
+  "Villes & Pass QR",
+  "المدن ورمز QR"
+ ],
+ [
+  "Active Digital Pass",
+  "Pass numérique actif",
+  "تصريح رقمي نشط"
+ ],
+ [
+  "Kingdom Map",
+  "Carte du Royaume",
+  "خريطة المملكة"
+ ],
+ [
+  "All Morocco",
+  "Tout le Maroc",
+  "كل المغرب"
+ ],
+ [
+  "Selected Corridor",
+  "Corridor sélectionné",
+  "الممر المحدد"
+ ],
+ [
+  "Lighting",
+  "Éclairage",
+  "الإضاءة"
+ ],
+ [
+  "Density",
+  "Affluence",
+  "الكثافة"
+ ],
+ [
+  "Illumination",
+  "Éclairage",
+  "الإضاءة"
+ ],
+ [
+  "Reroute",
+  "Dévier",
+  "تغيير المسار"
+ ],
+ [
+  "Switch",
+  "Changer",
+  "تبديل"
+ ],
+ [
+  "Submit Street Telemetry",
+  "Signaler une rue",
+  "الإبلاغ عن شارع"
+ ],
+ [
+  "Publish Report",
+  "Publier le rapport",
+  "نشر البلاغ"
+ ],
+ [
+  "Refresh Brief",
+  "Actualiser",
+  "تحديث الملخص"
+ ],
+ [
+  "Tactical Safety Brief",
+  "Note de sécurité",
+  "ملخص السلامة"
+ ],
+ [
+  "Official",
+  "Officiel",
+  "رسمي"
+ ],
+ [
+  "Your interests",
+  "Vos centres d'intérêt",
+  "اهتماماتك"
+ ],
+ [
+  "Select Active Kingdom Hub",
+  "Choisir la ville active",
+  "اختر المدينة النشطة"
+ ],
+ [
+  "Same budget, other cities",
+  "Même budget, autres villes",
+  "الميزانية نفسها، مدن أخرى"
+ ],
+ [
+  "Wallet Sync",
+  "Synchro portefeuille",
+  "مزامنة المحفظة"
+ ],
+ [
+  "Tap to switch",
+  "Touchez pour changer",
+  "اضغط للتبديل"
+ ],
+ [
+  "Crowd-Verified Telemetry",
+  "Données vérifiées par la communauté",
+  "بيانات موثّقة من المجتمع"
+ ],
+ [
+  "Traveler community",
+  "Communauté de voyageurs",
+  "مجتمع المسافرين"
+ ],
+ [
+  "Share a riad room",
+  "Partagez un riad",
+  "شارك غرفة رياض"
+ ],
+ [
+  "save",
+  "économisez",
+  "وفّر"
+ ],
+ [
+  "each",
+  "chacun",
+  "لكل شخص"
+ ],
+ [
+  "Back",
+  "Retour",
+  "رجوع"
+ ],
+ [
+  "Send",
+  "Envoyer",
+  "إرسال"
+ ],
+ [
+  "Delete",
+  "Supprimer",
+  "حذف"
+ ],
+ [
+  "Details",
+  "Détails",
+  "التفاصيل"
+ ],
+ [
+  "Dining",
+  "Restauration",
+  "المطاعم"
+ ],
+ [
+  "Phone",
+  "Téléphone",
+  "الهاتف"
+ ],
+ [
+  "Action Confirmed",
+  "Action confirmée",
+  "تم تأكيد الإجراء"
+ ],
+ [
+  "Corridor Advisory",
+  "Alerte de corridor",
+  "تنبيه المسار"
+ ],
+ [
+  "All-access tariff",
+  "Tarif tout accès",
+  "تعرفة الدخول الشامل"
+ ],
+ [
+  "Atlantic Ocean",
+  "Océan Atlantique",
+  "المحيط الأطلسي"
+ ],
+ [
+  "Mediterranean",
+  "Méditerranée",
+  "البحر الأبيض المتوسط"
+ ],
+ [
+  "Kingdom of Morocco",
+  "Royaume du Maroc",
+  "المملكة المغربية"
+ ],
+ [
+  "Load City Hub",
+  "Charger la ville",
+  "تحميل المدينة"
+ ],
+ [
+  "Optimal Corridor Flow",
+  "Flux optimal",
+  "تدفق مثالي"
+ ],
+ [
+  "Elevated Corridor Vigilance",
+  "Vigilance renforcée",
+  "يقظة مرتفعة"
+ ],
+ [
+  "High alert",
+  "Alerte élevée",
+  "تنبيه مرتفع"
+ ],
+ [
+  "Safe / Lit",
+  "Sûr / Éclairé",
+  "آمن / مضاء"
+ ],
+ [
+  "Sovereign Emergency Dispatch",
+  "Centre d'urgence",
+  "مركز الطوارئ"
+ ],
+ [
+  "Morocco & Medina Map",
+  "Carte du Maroc et de la médina",
+  "خريطة المغرب والمدينة القديمة"
+ ],
+ [
+  "Medina Topology",
+  "Topologie de la médina",
+  "تضاريس المدينة القديمة"
+ ],
+ [
+  "Log Street Corridor Status",
+  "Signaler l'état de la rue",
+  "تسجيل حالة الشارع"
+ ],
+ [
+  "Log Street Telemetry",
+  "Signaler une rue",
+  "تسجيل بيانات الشارع"
+ ],
+ [
+  "Field Observation",
+  "Observation terrain",
+  "ملاحظة ميدانية"
+ ],
+ [
+  "Corridor Classification",
+  "Classification de la rue",
+  "تصنيف الممر"
+ ],
+ [
+  "Alley, Gate, or Landmark",
+  "Ruelle, porte ou monument",
+  "زقاق أو باب أو معلم"
+ ],
+ [
+  "Share a photo from your trip",
+  "Partagez une photo de votre voyage",
+  "شارك صورة من رحلتك"
+ ],
+ [
+  "Share to the feed",
+  "Partager dans le fil",
+  "شارك في الخلاصة"
+ ],
+ [
+  "Publish to the community",
+  "Publier à la communauté",
+  "انشر للمجتمع"
+ ],
+ [
+  "Choose from your gallery or take one with your camera",
+  "Choisissez dans la galerie ou prenez une photo",
+  "اختر من المعرض أو التقط صورة"
+ ],
+ [
+  "Post a trip and find your duo or team",
+  "Publiez un voyage et trouvez votre duo ou équipe",
+  "انشر رحلة وابحث عن شريكك أو فريقك"
+ ],
+ [
+  "Find a Duo or Team, Matched to Your Budget and Days",
+  "Trouvez un duo ou une équipe selon votre budget et vos jours",
+  "ابحث عن شريك أو فريق حسب ميزانيتك وأيامك"
+ ],
+ [
+  "Crew: Duos & Teams",
+  "Équipes : duos et groupes",
+  "الفِرق: ثنائيات ومجموعات"
+ ],
+ [
+  "No posts here yet. Be the first to share one, or switch to All Morocco.",
+  "Pas encore de photos ici. Soyez le premier, ou choisissez Tout le Maroc.",
+  "لا توجد صور هنا بعد. كن الأول أو اختر كل المغرب."
+ ],
+ [
+  "No teams here yet. Post the first one in the New trip tab.",
+  "Pas encore d'équipes ici. Publiez la première dans l'onglet Nouveau voyage.",
+  "لا توجد فرق هنا بعد. انشر الأولى في تبويب رحلة جديدة."
+ ],
+ [
+  "No travelers match these filters. Try All Morocco.",
+  "Aucun voyageur ne correspond. Essayez Tout le Maroc.",
+  "لا يوجد مسافرون مطابقون. جرّب كل المغرب."
+ ],
+ [
+  "Demo chat: replies are simulated in this prototype.",
+  "Chat de démo : les réponses sont simulées.",
+  "دردشة تجريبية: الردود محاكاة."
+ ],
+ [
+  "Nothing fits the remaining amount.",
+  "Rien ne rentre dans le reste du budget.",
+  "لا شيء يناسب المبلغ المتبقي."
+ ],
+ [
+  "Open menu & shop",
+  "Ouvrir menu et boutiques",
+  "افتح القائمة والمتجر"
+ ],
+ [
+  "Accommodation tier",
+  "Catégorie d'hébergement",
+  "فئة الإقامة"
+ ],
+ [
+  "Cost per day (MAD)",
+  "Coût par jour (MAD)",
+  "التكلفة لليوم (درهم)"
+ ],
+ [
+  "Daily per capita",
+  "Par personne et par jour",
+  "يومياً للفرد"
+ ],
+ [
+  "Live Financial & Corridor Audit",
+  "Audit financier et sécurité en direct",
+  "تدقيق مالي وأمني مباشر"
+ ],
+ [
+  "Use Offline Deterministic Engine",
+  "Utiliser le moteur hors ligne",
+  "استخدام المحرك دون اتصال"
+ ],
+ [
+  "Connect Groq LPU",
+  "Connecter Groq LPU",
+  "ربط Groq LPU"
+ ],
+ [
+  "Configure Groq LPU API Key",
+  "Configurer la clé API Groq",
+  "إعداد مفتاح Groq"
+ ],
+ [
+  "Groq API Configuration",
+  "Configuration API Groq",
+  "إعداد واجهة Groq"
+ ],
+ [
+  "Darija / French Dispatch Card",
+  "Carte darija / français",
+  "بطاقة الدارجة / الفرنسية"
+ ],
+ [
+  "Darija (Moroccan Arabic)",
+  "Darija (arabe marocain)",
+  "الدارجة المغربية"
+ ],
+ [
+  "Dispatch Link: Multilingual Tourist Desk",
+  "Lien : bureau touristique multilingue",
+  "رابط: مكتب سياحي متعدد اللغات"
+ ],
+ [
+  "3-Second Tactile Beacon & Official Emergency Lines",
+  "Balise tactile 3 s et numéros d'urgence",
+  "إشارة لمس 3 ثوانٍ وأرقام الطوارئ"
+ ],
+ [
+  "360-Degree Tactical Safety Telemetry",
+  "Suivi de sécurité à 360°",
+  "متابعة السلامة 360°"
+ ],
+ [
+  "Synchronized City Hubs & Cryptographic QR Pass",
+  "Villes synchronisées et pass QR",
+  "مدن متزامنة وبطاقة QR"
+ ],
+ [
+  "Sovereign Kingdom & Medina Street Risk Grid",
+  "Grille de risque du royaume et des médinas",
+  "خريطة مخاطر المملكة والمدن القديمة"
+ ],
+ [
+  "Real-time municipal lighting, pedestrian flow, and merchant compliance updates",
+  "Éclairage, affluence piétonne et conformité commerçante en temps réel",
+  "الإنارة وحركة المشاة والتزام التجار لحظياً"
+ ],
+ [
+  "System Modules",
+  "Modules système",
+  "وحدات النظام"
+ ],
+ [
+  "Architectural Travel Telemetry",
+  "Télémétrie de voyage",
+  "بيانات السفر"
+ ],
+ [
+  "Medina, Mellah & Gueliz",
+  "Médina, Mellah et Guéliz",
+  "المدينة القديمة والملاح وجليز"
+ ],
+ [
+  "Fes el-Bali & Batha Quarter",
+  "Fès el-Bali et quartier Batha",
+  "فاس البالي وحي البطحاء"
+ ],
+ [
+  "Show city details",
+  "Afficher la ville",
+  "إظهار تفاصيل المدينة"
+ ],
+ [
+  "Marrakech",
+  "Marrakech",
+  "مراكش"
+ ],
+ [
+  "Chefchaouen",
+  "Chefchaouen",
+  "شفشاون"
+ ],
+ [
+  "Essaouira",
+  "Essaouira",
+  "الصويرة"
+ ],
+ [
+  "Fes",
+  "Fès",
+  "فاس"
+ ],
+ [
+  "Rabat",
+  "Rabat",
+  "الرباط"
+ ],
+ [
+  "Tanger",
+  "Tanger",
+  "طنجة"
+ ],
+ [
+  "Casablanca",
+  "Casablanca",
+  "الدار البيضاء"
+ ],
+ [
+  "Agadir",
+  "Agadir",
+  "أكادير"
+ ],
+ [
+  "Ouarzazate",
+  "Ouarzazate",
+  "ورزازات"
+ ],
+ [
+  "Meknes",
+  "Meknès",
+  "مكناس"
+ ],
+ [
+  "Laayoune",
+  "Laâyoune",
+  "العيون"
+ ],
+ [
+  "Dakhla",
+  "Dakhla",
+  "الداخلة"
+ ],
+ [
+  "Highlights",
+  "Points forts",
+  "أبرز المعالم"
+ ],
+ [
+  "Highlights of",
+  "Points forts de",
+  "أبرز معالم"
+ ],
+ [
+  "Highlights & cities",
+  "Points forts et villes",
+  "أبرز المعالم والمدن"
+ ],
+ [
+  "Free access",
+  "Accès libre",
+  "دخول مجاني"
+ ],
+ [
+  "Verified Terroirs & Cooperatives",
+  "Terroirs et coopératives vérifiés",
+  "منتجات وتعاونيات موثوقة"
+ ],
+ [
+  "Menu & Real Prices",
+  "Menu et prix réels",
+  "القائمة والأسعار الحقيقية"
+ ],
+ [
+  "Crafts & Fair Prices",
+  "Artisanat et prix équitables",
+  "الحرف والأسعار العادلة"
+ ],
+ [
+  "Where to Stay in Morocco",
+  "Où dormir au Maroc",
+  "أين تقيم في المغرب"
+ ],
+ [
+  "Morocco, with peace of mind",
+  "Le Maroc en toute sérénité",
+  "المغرب بكل طمأنينة"
+ ],
+ [
+  "Stories",
+  "Stories",
+  "القصص"
+ ],
+ [
+  "Your story",
+  "Votre story",
+  "قصتك"
+ ],
+ [
+  "Your profile",
+  "Votre profil",
+  "ملفك الشخصي"
+ ],
+ [
+  "Edit",
+  "Modifier",
+  "تعديل"
+ ],
+ [
+  "Save",
+  "Enregistrer",
+  "حفظ"
+ ],
+ [
+  "Posts",
+  "Publications",
+  "منشورات"
+ ],
+ [
+  "Trips",
+  "Voyages",
+  "رحلات"
+ ],
+ [
+  "Reports",
+  "Signalements",
+  "بلاغات"
+ ],
+ [
+  "Display name",
+  "Nom affiché",
+  "الاسم"
+ ],
+ [
+  "Short bio",
+  "Courte bio",
+  "نبذة قصيرة"
+ ],
+ [
+  "Add a short bio",
+  "Ajoutez une courte bio",
+  "أضف نبذة قصيرة"
+ ],
+ [
+  "Proof (photo, PDF or video)",
+  "Preuve (photo, PDF ou vidéo)",
+  "إثبات (صورة أو PDF أو فيديو)"
+ ],
+ [
+  "Add photos or files",
+  "Ajouter photos ou fichiers",
+  "أضف صورا أو ملفات"
+ ],
+ [
+  "Evidence attached",
+  "Preuve jointe",
+  "إثبات مرفق"
+ ],
+ [
+  "Remove",
+  "Retirer",
+  "إزالة"
+ ],
+ [
+  "Free",
+  "Gratuit",
+  "مجاني"
+ ],
+ [
+  "My posts",
+  "Mes publications",
+  "منشوراتي"
+ ],
+ [
+  "Question",
+  "Question",
+  "سؤال"
+ ],
+ [
+  "Story",
+  "Story",
+  "قصة"
+ ],
+ [
+  "Heads-up",
+  "Alerte",
+  "تنبيه"
+ ],
+ [
+  "All posts",
+  "Toutes",
+  "كل المنشورات"
+ ],
+ [
+  "New trip",
+  "Nouveau voyage",
+  "رحلة جديدة"
+ ],
+ [
+  "Photo",
+  "Photo",
+  "صورة"
+ ],
+ [
+  "Publish",
+  "Publier",
+  "نشر"
+ ],
+ [
+  "Close",
+  "Fermer",
+  "إغلاق"
+ ],
+ [
+  "Delete",
+  "Supprimer",
+  "حذف"
+ ],
+ [
+  "Share a tip, ask a question or post a story",
+  "Partagez une astuce, posez une question ou publiez une story",
+  "شارك نصيحة أو اطرح سؤالا أو انشر قصة"
+ ],
+ [
+  "Write something",
+  "Écrivez quelque chose",
+  "اكتب شيئا"
+ ],
+ [
+  "Add a few words or a photo before publishing.",
+  "Ajoutez quelques mots ou une photo avant de publier.",
+  "أضف بضع كلمات أو صورة قبل النشر."
+ ],
+ [
+  "No posts here yet. Be the first to share one, or switch to All Morocco.",
+  "Pas encore de publications ici. Soyez le premier, ou passez à Tout le Maroc.",
+  "لا توجد منشورات هنا بعد. كن الأول أو انتقل إلى كل المغرب."
+ ]
+]

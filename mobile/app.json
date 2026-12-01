@@ -1,0 +1,2 @@
+{ "expo": { "name": "RAHAL", "slug": "rahal", "version": "1.0.0", "orientation": "portrait", "userInterfaceStyle": "automatic",
+  "ios": { "supportsTablet": true, "bundleIdentifier": "ma.rahal.app" }, "android": { "package": "ma.rahal.app" } } }

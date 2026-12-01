@@ -1,0 +1,900 @@
+{
+  "marrakech": {
+    "id": "marrakech",
+    "name": "Marrakech",
+    "arabic": "مراكش",
+    "region": "Marrakech-Safi",
+    "coords": "31.6295 N, 7.9811 W",
+    "subtitle": "Jemaa el-Fnaa, Koutoubia & Majorelle",
+    "serenitySafe": 94.2,
+    "serenityAlert": 67.5,
+    "passCode": "MA-RAK-2030-94A",
+    "passName": "Ochre Heritage & Safe-Corridor Pass",
+    "passPrice": 390,
+    "transitNote": "ALSA Electric Bus L19 & Verified Petit Taxi Stand",
+    "radarNodes": [
+      {
+        "id": "n1",
+        "code": "BP-01",
+        "type": "police",
+        "label": "Brigade Touristique Jemaa el-Fnaa",
+        "dist": "130m",
+        "x": 34,
+        "y": 30,
+        "status": "ACTIVE 24/7"
+      },
+      {
+        "id": "n2",
+        "code": "SR-04",
+        "type": "refuge",
+        "label": "Riad Zitoune Safe Refuge Partner",
+        "dist": "210m",
+        "x": 72,
+        "y": 38,
+        "status": "VERIFIED"
+      },
+      {
+        "id": "n3",
+        "code": "PH-09",
+        "type": "pharmacy",
+        "label": "Pharmacie de Garde Koutoubia",
+        "dist": "310m",
+        "x": 26,
+        "y": 68,
+        "status": "OPEN NOW"
+      },
+      {
+        "id": "n4",
+        "code": "TR-02",
+        "type": "transit",
+        "label": "ONCF Marrakech Central Rail Link",
+        "dist": "440m",
+        "x": 66,
+        "y": 74,
+        "status": "PATROLLED"
+      }
+    ],
+    "streets": [
+      {
+        "id": "st-1",
+        "name": "Rue Riad Zitoun el Jdid",
+        "level": "safe",
+        "score": "98% SAFE",
+        "lighting": "Solar LED Grid Active",
+        "crowd": "Moderate / Family Flow",
+        "note": "Primary patrolled pedestrian spine linking Bahia Palace and Jemaa el-Fnaa with continuous Brigade visibility.",
+        "path": "M 40 245 L 145 185 L 245 135 L 320 75"
+      },
+      {
+        "id": "st-2",
+        "name": "Souk Semmarine Covered Axis",
+        "level": "caution",
+        "score": "76% CAUTION",
+        "lighting": "Lattice Daylight",
+        "crowd": "High Afternoon Density",
+        "note": "Peak commercial foot traffic between 15:00 and 19:00. Keep bags front-facing; municipal price signage active.",
+        "path": "M 85 55 L 145 185 L 190 265"
+      },
+      {
+        "id": "st-3",
+        "name": "Derb El Ferrane North Cul-de-Sac",
+        "level": "suspect",
+        "score": "41% ALERT",
+        "lighting": "Low Illumination After 21:00",
+        "crowd": "Unmonitored / Touts",
+        "note": "Detour advised after dusk. Unlicensed guide solicitation reported near closed tannery gate.",
+        "path": "M 245 135 L 295 205 L 330 255"
+      }
+    ]
+  },
+  "chefchaouen": {
+    "id": "chefchaouen",
+    "name": "Chefchaouen",
+    "arabic": "شفشاون",
+    "region": "Tanger-Tetouan-Al Hoceima",
+    "coords": "35.1688 N, 5.2636 W",
+    "subtitle": "Blue Pearl Medina, Ras El Maa & Akchour",
+    "serenitySafe": 98.1,
+    "serenityAlert": 78.4,
+    "passCode": "MA-CHX-2030-18B",
+    "passName": "Rif Blue Pearl Artisan & Trail Pass",
+    "passPrice": 280,
+    "transitNote": "CTM Intercity Terminal & Rif Trail Beacon Sync",
+    "radarNodes": [
+      {
+        "id": "c1",
+        "code": "BP-03",
+        "type": "police",
+        "label": "Outa el Hammam Tourist Brigade",
+        "dist": "95m",
+        "x": 48,
+        "y": 28,
+        "status": "ACTIVE 24/7"
+      },
+      {
+        "id": "c2",
+        "code": "SR-07",
+        "type": "refuge",
+        "label": "Dar Echchaouen Safe Haven",
+        "dist": "180m",
+        "x": 74,
+        "y": 50,
+        "status": "VERIFIED"
+      },
+      {
+        "id": "c3",
+        "code": "PH-02",
+        "type": "pharmacy",
+        "label": "Pharmacie Al Andalus Garde",
+        "dist": "240m",
+        "x": 24,
+        "y": 60,
+        "status": "OPEN NOW"
+      }
+    ],
+    "streets": [
+      {
+        "id": "st-1",
+        "name": "Avenue Hassan II to Outa el Hammam",
+        "level": "safe",
+        "score": "99% SAFE",
+        "lighting": "Full Municipal Floodlights",
+        "crowd": "Calm Pedestrian Flow",
+        "note": "Main blue-washed boulevard with bilingual wayfinding markers and 24-hour patrol.",
+        "path": "M 40 240 L 160 175 L 290 100"
+      },
+      {
+        "id": "st-2",
+        "name": "Ras El Maa Spring Stone Steps",
+        "level": "caution",
+        "score": "81% CAUTION",
+        "lighting": "Lantern Illumination",
+        "crowd": "Damp Cobblestones",
+        "note": "High pedestrian concentration near mountain spring terraces; wear non-slip footwear.",
+        "path": "M 160 175 L 240 230 L 315 245"
+      },
+      {
+        "id": "st-3",
+        "name": "Upper Bouzafer Unlit Ridge Trail",
+        "level": "suspect",
+        "score": "46% ALERT",
+        "lighting": "Unlit Mountain Path",
+        "crowd": "Isolated After Dusk",
+        "note": "Do not ascend Spanish Mosque ridge solo after sunset without a licensed mountain guide.",
+        "path": "M 120 70 L 160 175"
+      }
+    ]
+  },
+  "essaouira": {
+    "id": "essaouira",
+    "name": "Essaouira",
+    "arabic": "الصويرة",
+    "region": "Marrakech-Safi Coast",
+    "coords": "31.5085 N, 9.7595 W",
+    "subtitle": "Skala Ramparts, Atlantic Port & Gnawa",
+    "serenitySafe": 96.4,
+    "serenityAlert": 73,
+    "passCode": "MA-ESU-2030-42C",
+    "passName": "Mogador Ramparts & Argan Belt Pass",
+    "passPrice": 310,
+    "transitNote": "Supratours Coastal Hub & Corniche Promenade",
+    "radarNodes": [
+      {
+        "id": "e1",
+        "code": "BP-05",
+        "type": "police",
+        "label": "Bab Sbaa Brigade Touristique",
+        "dist": "115m",
+        "x": 36,
+        "y": 36,
+        "status": "ACTIVE 24/7"
+      },
+      {
+        "id": "e2",
+        "code": "SR-11",
+        "type": "refuge",
+        "label": "Heure Bleue Safe Partner",
+        "dist": "205m",
+        "x": 68,
+        "y": 34,
+        "status": "VERIFIED"
+      },
+      {
+        "id": "e3",
+        "code": "PH-04",
+        "type": "pharmacy",
+        "label": "Pharmacie Mogador Centre",
+        "dist": "280m",
+        "x": 42,
+        "y": 74,
+        "status": "OPEN NOW"
+      }
+    ],
+    "streets": [
+      {
+        "id": "st-1",
+        "name": "Avenue de l Istiqlal & Place Moulay Hassan",
+        "level": "safe",
+        "score": "97% SAFE",
+        "lighting": "Coastal Boulevard Grid",
+        "crowd": "Open & Ventilated",
+        "note": "Wide 18th-century grid avenues with high visibility and continuous coastal guard presence.",
+        "path": "M 45 220 L 175 160 L 310 110"
+      },
+      {
+        "id": "st-2",
+        "name": "Atlantic Fishing Port Auction Pier",
+        "level": "caution",
+        "score": "78% CAUTION",
+        "lighting": "Harbor Mast Lights",
+        "crowd": "Active Port Operations",
+        "note": "Working trawler offloading zone; watch wet planks and mooring lines.",
+        "path": "M 175 160 L 220 250 L 290 265"
+      },
+      {
+        "id": "st-3",
+        "name": "South Dune Beach Perimeter",
+        "level": "suspect",
+        "score": "44% ALERT",
+        "lighting": "No Night Lighting",
+        "crowd": "Isolated Coastal Dunes",
+        "note": "Strong Atlantic rip currents and unlit dunes after dark. Remain along the lit Corniche.",
+        "path": "M 75 80 L 175 160"
+      }
+    ]
+  },
+  "fes": {
+    "id": "fes",
+    "name": "Fes",
+    "arabic": "فاس",
+    "region": "Fes-Meknes",
+    "coords": "34.0331 N, 5.0003 W",
+    "subtitle": "Bab Bou Jeloud, Tanneries & Al-Qarawiyyin",
+    "serenitySafe": 91.5,
+    "serenityAlert": 63.2,
+    "passCode": "MA-FEZ-2030-77D",
+    "passName": "Imperial Medina Precision Pass",
+    "passPrice": 420,
+    "transitNote": "ONCF Fes-Ville & Bab Bou Jeloud Safe Hub",
+    "radarNodes": [
+      {
+        "id": "f1",
+        "code": "BP-02",
+        "type": "police",
+        "label": "Bab Bou Jeloud Tourist Police",
+        "dist": "110m",
+        "x": 30,
+        "y": 35,
+        "status": "ACTIVE 24/7"
+      },
+      {
+        "id": "f2",
+        "code": "SR-09",
+        "type": "refuge",
+        "label": "Palais Faraj Safe Refuge",
+        "dist": "250m",
+        "x": 72,
+        "y": 42,
+        "status": "VERIFIED"
+      },
+      {
+        "id": "f3",
+        "code": "PH-06",
+        "type": "pharmacy",
+        "label": "Pharmacie Batha 24h",
+        "dist": "195m",
+        "x": 42,
+        "y": 70,
+        "status": "OPEN NOW"
+      }
+    ],
+    "streets": [
+      {
+        "id": "st-1",
+        "name": "Talaa Kebira (Bab Bou Jeloud to Karaouiyine)",
+        "level": "safe",
+        "score": "95% SAFE",
+        "lighting": "Smart Heritage Lanterns",
+        "crowd": "Structured Artisan Flow",
+        "note": "Primary historical artery with frequent tourist police checkpoints and clear signage.",
+        "path": "M 40 235 L 155 170 L 305 95"
+      },
+      {
+        "id": "st-2",
+        "name": "Chouara Tannery Viewpoint Lanes",
+        "level": "caution",
+        "score": "72% CAUTION",
+        "lighting": "Narrow Stone Corridors",
+        "crowd": "High Vendor Solicitation",
+        "note": "Proceed exclusively to TARGA-certified leather terraces; decline unsolicited escorts.",
+        "path": "M 155 170 L 225 235 L 300 250"
+      },
+      {
+        "id": "st-3",
+        "name": "Oued Zhoun Vaulted Dead-End",
+        "level": "suspect",
+        "score": "39% ALERT",
+        "lighting": "Dim Vaulted Passages",
+        "crowd": "GPS Signal Attenuation",
+        "note": "High risk of disorientation in unmapped cul-de-sacs. Remain on Talaa arteries.",
+        "path": "M 110 65 L 155 170"
+      }
+    ]
+  },
+  "rabat": {
+    "id": "rabat",
+    "name": "Rabat",
+    "arabic": "الرباط",
+    "region": "Rabat-Sale-Kenitra",
+    "coords": "34.0209 N, 6.8416 W",
+    "subtitle": "Kasbah des Oudayas, Hassan Tower & Chellah",
+    "serenitySafe": 97.6,
+    "serenityAlert": 81,
+    "passCode": "MA-RBA-2030-01E",
+    "passName": "Capital Heritage & Tramway Pass",
+    "passPrice": 340,
+    "transitNote": "Rabat-Salé Tramway L1/L2 & ONCF Agdal TGV",
+    "radarNodes": [
+      {
+        "id": "r1",
+        "code": "BP-08",
+        "type": "police",
+        "label": "Oudayas Esplanade Brigade",
+        "dist": "105m",
+        "x": 38,
+        "y": 32,
+        "status": "ACTIVE 24/7"
+      },
+      {
+        "id": "r2",
+        "code": "SR-14",
+        "type": "refuge",
+        "label": "Villa Mandarine Safe Partner",
+        "dist": "230m",
+        "x": 70,
+        "y": 46,
+        "status": "VERIFIED"
+      },
+      {
+        "id": "r3",
+        "code": "TR-01",
+        "type": "transit",
+        "label": "Bab El Had Tramway Station",
+        "dist": "180m",
+        "x": 45,
+        "y": 72,
+        "status": "MONITORED"
+      }
+    ],
+    "streets": [
+      {
+        "id": "st-1",
+        "name": "Avenue Mohammed V & Kasbah des Oudayas",
+        "level": "safe",
+        "score": "99% SAFE",
+        "lighting": "Diplomatic Corridor LEDs",
+        "crowd": "Orderly Promenade",
+        "note": "Wide tree-lined capital boulevard with tramway access and continuous security presence.",
+        "path": "M 40 230 L 170 165 L 305 90"
+      },
+      {
+        "id": "st-2",
+        "name": "Bouregreg Marina Footbridge",
+        "level": "caution",
+        "score": "84% CAUTION",
+        "lighting": "Architectural Floodlights",
+        "crowd": "Evening Leisure Peak",
+        "note": "High evening family foot traffic; observe bicycle lane markings along the riverfront.",
+        "path": "M 170 165 L 245 235 L 315 245"
+      },
+      {
+        "id": "st-3",
+        "name": "Lower Atlantic Breakwater Rocks",
+        "level": "suspect",
+        "score": "47% ALERT",
+        "lighting": "Sea Spray / Slippery",
+        "crowd": "High Tide Hazard",
+        "note": "Avoid outer seawall tetrapods during Atlantic swell advisories.",
+        "path": "M 95 70 L 170 165"
+      }
+    ]
+  },
+  "tanger": {
+    "id": "tanger",
+    "name": "Tangier",
+    "arabic": "طنجة",
+    "region": "Tanger-Tetouan-Al Hoceima",
+    "coords": "35.7595 N, 5.8340 W",
+    "subtitle": "Cap Spartel, Caves of Hercules & Cafe Hafa",
+    "serenitySafe": 95,
+    "serenityAlert": 72,
+    "passCode": "MA-TNG-2030-21F",
+    "passName": "Strait Gateway Kasbah Pass",
+    "passPrice": 320,
+    "transitNote": "Al Boraq TGV Tanger-Ville & Petit Taxi Rank",
+    "radarNodes": [
+      {
+        "id": "t0",
+        "code": "BP-10",
+        "type": "police",
+        "label": "Tourist Police Grand Socco",
+        "dist": "120m",
+        "x": 34,
+        "y": 30,
+        "status": "ACTIVE 24/7"
+      },
+      {
+        "id": "t1",
+        "code": "SR-11",
+        "type": "refuge",
+        "label": "Dar Nour Safe Guesthouse",
+        "dist": "230m",
+        "x": 72,
+        "y": 38,
+        "status": "VERIFIED"
+      },
+      {
+        "id": "t2",
+        "code": "PH-12",
+        "type": "pharmacy",
+        "label": "Pharmacie Zellaka Garde",
+        "dist": "300m",
+        "x": 26,
+        "y": 68,
+        "status": "OPEN NOW"
+      }
+    ],
+    "streets": [
+      {
+        "id": "st-1",
+        "name": "Rue Siaghine Medina Axis",
+        "level": "safe",
+        "score": "96% SAFE",
+        "lighting": "Municipal LED Grid",
+        "crowd": "Steady Tourist Flow",
+        "note": "Main spine from Grand Socco to the Kasbah, patrolled and well lit."
+      },
+      {
+        "id": "st-2",
+        "name": "Kasbah Ramparts Viewpoint",
+        "level": "caution",
+        "score": "80% CAUTION",
+        "lighting": "Lantern Lighting",
+        "crowd": "Evening Sunset Crowd",
+        "note": "Busy at sunset; keep bags zipped near the viewpoint."
+      },
+      {
+        "id": "st-3",
+        "name": "Port Perimeter After Dark",
+        "level": "suspect",
+        "score": "43% ALERT",
+        "lighting": "Sparse Dock Lighting",
+        "crowd": "Isolated After Closing",
+        "note": "Avoid the dock fence line after 22:00."
+      }
+    ]
+  },
+  "casablanca": {
+    "id": "casablanca",
+    "name": "Casablanca",
+    "arabic": "الدار البيضاء",
+    "region": "Casablanca-Settat",
+    "coords": "33.5731 N, 7.5898 W",
+    "subtitle": "Hassan II Mosque, Art Deco & Habous",
+    "serenitySafe": 93,
+    "serenityAlert": 70.5,
+    "passCode": "MA-CAS-2030-33G",
+    "passName": "Atlantic Metropolis Tramway Pass",
+    "passPrice": 360,
+    "transitNote": "Casa Tramway T1/T2 & ONCF Casa-Voyageurs",
+    "radarNodes": [
+      {
+        "id": "c0",
+        "code": "BP-10",
+        "type": "police",
+        "label": "Tourist Police Hassan II",
+        "dist": "140m",
+        "x": 34,
+        "y": 30,
+        "status": "ACTIVE 24/7"
+      },
+      {
+        "id": "c1",
+        "code": "SR-11",
+        "type": "refuge",
+        "label": "Riad Kniza Safe Partner",
+        "dist": "260m",
+        "x": 72,
+        "y": 38,
+        "status": "VERIFIED"
+      },
+      {
+        "id": "c2",
+        "code": "PH-12",
+        "type": "pharmacy",
+        "label": "Pharmacie Maarif Garde",
+        "dist": "320m",
+        "x": 26,
+        "y": 68,
+        "status": "OPEN NOW"
+      }
+    ],
+    "streets": [
+      {
+        "id": "st-1",
+        "name": "Boulevard de la Corniche Ain Diab",
+        "level": "safe",
+        "score": "97% SAFE",
+        "lighting": "Seafront LED Grid",
+        "crowd": "Families & Joggers",
+        "note": "Wide promenade with steady evening patrols."
+      },
+      {
+        "id": "st-2",
+        "name": "Old Medina & Sqala Lanes",
+        "level": "caution",
+        "score": "77% CAUTION",
+        "lighting": "Narrow Lanterns",
+        "crowd": "Vendor Density",
+        "note": "Compact old town; agree prices before buying."
+      },
+      {
+        "id": "st-3",
+        "name": "Central Market Back Streets",
+        "level": "suspect",
+        "score": "41% ALERT",
+        "lighting": "Unlit Service Alleys",
+        "crowd": "Low Footfall At Night",
+        "note": "Skip the service alleys behind the market after dark."
+      }
+    ]
+  },
+  "agadir": {
+    "id": "agadir",
+    "name": "Agadir",
+    "arabic": "أكادير",
+    "region": "Souss-Massa",
+    "coords": "30.4278 N, 9.5981 W",
+    "subtitle": "Golden Bay Corniche, Oufella & Taghazout",
+    "serenitySafe": 96,
+    "serenityAlert": 74,
+    "passCode": "MA-AGA-2030-47H",
+    "passName": "Souss Coast & Marina Pass",
+    "passPrice": 290,
+    "transitNote": "Urban Bus Alsa Lines & Taghazout Shared Taxi",
+    "radarNodes": [
+      {
+        "id": "a0",
+        "code": "BP-10",
+        "type": "police",
+        "label": "Brigade Touristique Corniche",
+        "dist": "110m",
+        "x": 34,
+        "y": 30,
+        "status": "ACTIVE 24/7"
+      },
+      {
+        "id": "a1",
+        "code": "SR-11",
+        "type": "refuge",
+        "label": "Marina Safe Partner Hotel",
+        "dist": "240m",
+        "x": 72,
+        "y": 38,
+        "status": "VERIFIED"
+      },
+      {
+        "id": "a2",
+        "code": "PH-12",
+        "type": "pharmacy",
+        "label": "Pharmacie Founty Garde",
+        "dist": "290m",
+        "x": 26,
+        "y": 68,
+        "status": "OPEN NOW"
+      }
+    ],
+    "streets": [
+      {
+        "id": "st-1",
+        "name": "Boulevard du 20 Aout Corniche",
+        "level": "safe",
+        "score": "98% SAFE",
+        "lighting": "Full Promenade Lighting",
+        "crowd": "Beachgoers & Cafes",
+        "note": "Resort-grade promenade with constant foot traffic."
+      },
+      {
+        "id": "st-2",
+        "name": "Souk El Had Covered Aisles",
+        "level": "caution",
+        "score": "79% CAUTION",
+        "lighting": "Daylight Roofing",
+        "crowd": "Peak Morning Crush",
+        "note": "Crowded mornings; watch pockets near the spice stalls."
+      },
+      {
+        "id": "st-3",
+        "name": "Kasbah Oufella Hill Road",
+        "level": "suspect",
+        "score": "45% ALERT",
+        "lighting": "Unlit Hill Road",
+        "crowd": "Isolated After Dusk",
+        "note": "Go up by day only; the road is dark and quiet after sunset."
+      }
+    ]
+  },
+  "ouarzazate": {
+    "id": "ouarzazate",
+    "name": "Ouarzazate",
+    "arabic": "ورزازات",
+    "region": "Draa-Tafilalet",
+    "coords": "30.9189 N, 6.8934 W",
+    "subtitle": "Ait Benhaddou, Taourirt & Cinema Studios",
+    "serenitySafe": 97,
+    "serenityAlert": 76,
+    "passCode": "MA-OUA-2030-58J",
+    "passName": "Atlas Gate & Film Kasbah Pass",
+    "passPrice": 240,
+    "transitNote": "Supratours Hub & Licensed 4x4 Desert Operators",
+    "radarNodes": [
+      {
+        "id": "o0",
+        "code": "BP-10",
+        "type": "police",
+        "label": "Gendarmerie Tourist Post",
+        "dist": "150m",
+        "x": 34,
+        "y": 30,
+        "status": "ACTIVE 24/7"
+      },
+      {
+        "id": "o1",
+        "code": "SR-11",
+        "type": "refuge",
+        "label": "Dar Kamar Safe Partner",
+        "dist": "280m",
+        "x": 72,
+        "y": 38,
+        "status": "VERIFIED"
+      },
+      {
+        "id": "o2",
+        "code": "PH-12",
+        "type": "pharmacy",
+        "label": "Pharmacie Taourirt Garde",
+        "dist": "340m",
+        "x": 26,
+        "y": 68,
+        "status": "OPEN NOW"
+      }
+    ],
+    "streets": [
+      {
+        "id": "st-1",
+        "name": "Avenue Mohammed V Centre",
+        "level": "safe",
+        "score": "97% SAFE",
+        "lighting": "Municipal LED Grid",
+        "crowd": "Calm Town Centre",
+        "note": "Orderly main avenue with cafes and banks."
+      },
+      {
+        "id": "st-2",
+        "name": "Taourirt Kasbah Approach",
+        "level": "caution",
+        "score": "82% CAUTION",
+        "lighting": "Lantern Lighting",
+        "crowd": "Tour Group Peaks",
+        "note": "Midday group tours; hire only licensed guides."
+      },
+      {
+        "id": "st-3",
+        "name": "Ait Benhaddou Road After Dusk",
+        "level": "suspect",
+        "score": "44% ALERT",
+        "lighting": "Unlit Rural Road",
+        "crowd": "Isolated Desert Road",
+        "note": "Do not drive the Ait Benhaddou road after dark."
+      }
+    ]
+  },
+  "meknes": {
+    "id": "meknes",
+    "name": "Meknes",
+    "arabic": "مكناس",
+    "region": "Fes-Meknes",
+    "coords": "33.8935 N, 5.5473 W",
+    "subtitle": "Bab Mansour, Heri es-Souani & Volubilis",
+    "serenitySafe": 95.5,
+    "serenityAlert": 72.5,
+    "passCode": "MA-MEK-2030-69K",
+    "passName": "Imperial City Heritage Pass",
+    "passPrice": 260,
+    "transitNote": "ONCF Meknes-Ville & Petit Taxi Rank",
+    "radarNodes": [
+      {
+        "id": "m0",
+        "code": "BP-10",
+        "type": "police",
+        "label": "Tourist Police El Hedim",
+        "dist": "100m",
+        "x": 34,
+        "y": 30,
+        "status": "ACTIVE 24/7"
+      },
+      {
+        "id": "m1",
+        "code": "SR-11",
+        "type": "refuge",
+        "label": "Dar Sultana Safe Partner",
+        "dist": "220m",
+        "x": 72,
+        "y": 38,
+        "status": "VERIFIED"
+      },
+      {
+        "id": "m2",
+        "code": "PH-12",
+        "type": "pharmacy",
+        "label": "Pharmacie Bab Mansour Garde",
+        "dist": "300m",
+        "x": 26,
+        "y": 68,
+        "status": "OPEN NOW"
+      }
+    ],
+    "streets": [
+      {
+        "id": "st-1",
+        "name": "Place El Hedim & Bab Mansour",
+        "level": "safe",
+        "score": "96% SAFE",
+        "lighting": "Square Floodlights",
+        "crowd": "Families & Cafes",
+        "note": "Open imperial square with constant patrols."
+      },
+      {
+        "id": "st-2",
+        "name": "Souk Sebat Covered Market",
+        "level": "caution",
+        "score": "78% CAUTION",
+        "lighting": "Roof Daylight",
+        "crowd": "Vendor Density",
+        "note": "Busy covered souk; fix prices before you buy."
+      },
+      {
+        "id": "st-3",
+        "name": "Mellah Back Alleys",
+        "level": "suspect",
+        "score": "46% ALERT",
+        "lighting": "Dim Vaulted Alleys",
+        "crowd": "Low Footfall At Night",
+        "note": "Avoid the back alleys alone after 21:00."
+      }
+    ]
+  },
+  "kenitra": {
+    "id": "kenitra",
+    "name": "Kenitra",
+    "arabic": "القنيطرة",
+    "region": "Rabat-Salé-Kénitra",
+    "coords": "34.2610 N, 6.5802 W",
+    "subtitle": "Mehdia Surf, Kasbah, Sebou & Lake Boughaba",
+    "serenitySafe": 91.4,
+    "serenityAlert": 72.0,
+    "passCode": "MA-KTR-2030-28K",
+    "passName": "Mehdia Coast & Sebou Explorer Pass",
+    "passPrice": 280,
+    "transitNote": "Gare Kenitra (Al Boraq TGV, TNR) & Mehdia Grand Taxis",
+    "radarNodes": [
+      {
+        "id": "k1",
+        "code": "TR-01",
+        "type": "transit",
+        "label": "Gare Kenitra TGV High-Speed Hub",
+        "dist": "120m",
+        "x": 30,
+        "y": 60,
+        "status": "ACTIVE 24/7"
+      },
+      {
+        "id": "k2",
+        "code": "BP-02",
+        "type": "police",
+        "label": "Commissariat Central Kenitra (District 1)",
+        "dist": "180m",
+        "x": 42,
+        "y": 48,
+        "status": "POLICE SECOURS 24/7"
+      },
+      {
+        "id": "k3",
+        "code": "PH-04",
+        "type": "pharmacy",
+        "label": "Pharmacie de Garde Place Administrative",
+        "dist": "250m",
+        "x": 52,
+        "y": 55,
+        "status": "OPEN NOW"
+      },
+      {
+        "id": "k4",
+        "code": "SR-07",
+        "type": "refuge",
+        "label": "Kasbah Mehdia Heritage Safe Hub",
+        "dist": "8.4km",
+        "x": 70,
+        "y": 40,
+        "status": "VERIFIED POINT"
+      },
+      {
+        "id": "k5",
+        "code": "SR-09",
+        "type": "refuge",
+        "label": "Mehdia Surf Club Maritime Safety Station",
+        "dist": "9.2km",
+        "x": 78,
+        "y": 35,
+        "status": "LIFESAVING & FIRST AID"
+      },
+      {
+        "id": "k6",
+        "code": "PH-12",
+        "type": "pharmacy",
+        "label": "Pharmacie Mehdia Plage Front de Mer",
+        "dist": "9.5km",
+        "x": 82,
+        "y": 42,
+        "status": "DAY & NIGHT"
+      }
+    ],
+    "streets": [
+      {
+        "id": "st-1",
+        "name": "Avenue Mohammed V Commercial Spine",
+        "level": "safe",
+        "score": "95% SAFE",
+        "lighting": "Solar LED Grid Active",
+        "crowd": "Families, Cafes & Shopping",
+        "note": "Main lighted artery linking administrative center and cafes with municipal police presence."
+      },
+      {
+        "id": "st-2",
+        "name": "Boulevard Front de Mer Mehdia & Surf Strip",
+        "level": "safe",
+        "score": "92% SAFE",
+        "lighting": "Coastal Boulevard Lighting",
+        "crowd": "Sunset Spectators, Surfers & Diners",
+        "note": "Lively coastal boulevard overlooking Atlantic breaks, bustling terraces until midnight in summer."
+      },
+      {
+        "id": "st-3",
+        "name": "Souk Khabazate Traditional Market Alley",
+        "level": "caution",
+        "score": "78% CAUTION",
+        "lighting": "Market Overhead Light",
+        "crowd": "Dense Shopper Flow (16:00-19:30)",
+        "note": "Vibrant traditional market. Keep wallets secure in crowded clothing and spice corridors."
+      },
+      {
+        "id": "st-4",
+        "name": "Port de Peche Mehdia & Fish Grill Quays",
+        "level": "safe",
+        "score": "89% SAFE",
+        "lighting": "Quayside Lighting",
+        "crowd": "Fishermen & Plancha Diners",
+        "note": "Authentic fishermen docks with fresh sardine auctions; well-populated daytime and dinner spot."
+      },
+      {
+        "id": "st-5",
+        "name": "Route de Mehdia / Forest Boundary after dark",
+        "level": "caution",
+        "score": "68% CAUTION",
+        "lighting": "Intermittent Highway Lighting",
+        "crowd": "Vehicle Transit Only",
+        "note": "Bordering Maamora eucalyptus groves; transit by registered petit or grand taxi after 21:00."
+      }
+    ]
+  }
+}

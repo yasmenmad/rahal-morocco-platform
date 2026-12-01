@@ -1,0 +1,13 @@
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    environment: { POSTGRES_USER: rahal, POSTGRES_PASSWORD: rahal, POSTGRES_DB: rahal }
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck: { test: ["CMD-SHELL", "pg_isready -U rahal"], interval: 5s, retries: 10 }
+  api:
+    build: .
+    env_file: .env
+    environment: { DATABASE_URL: "postgresql+psycopg://rahal:rahal@db:5432/rahal" }
+    ports: ["8000:8000"]
+    depends_on: { db: { condition: service_healthy } }
+volumes: { pgdata: {} }

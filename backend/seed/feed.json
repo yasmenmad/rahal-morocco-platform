@@ -1,0 +1,240 @@
+[
+ [
+  "f1",
+  "mei",
+  "chefchaouen",
+  "Blue lanes before the crowds. Worth the 7am alarm.",
+  128,
+  3,
+  [
+   [
+    "Amina K.",
+    "Perfect light!"
+   ]
+  ],
+  "story",
+  0,
+  "chefchaouen:center"
+ ],
+ [
+  "f2",
+  "diego",
+  "essaouira",
+  "Stopped at a women-run argan cooperative between surf sessions. The oil is pressed by hand.",
+  214,
+  5,
+  [
+   [
+    "Elena P.",
+    "Sunset here is unreal."
+   ]
+  ],
+  "story",
+  0,
+  "argan_coop:center"
+ ],
+ [
+  "f3",
+  "hye",
+  "ouarzazate",
+  "Sunrise near Ait Benhaddou. Bring a jacket, it is cold at dawn.",
+  187,
+  9,
+  [],
+  "story",
+  0,
+  "ait_benhaddou:center"
+ ],
+ [
+  "f4",
+  "sara",
+  "marrakech",
+  "Tanjia at a family stall, 95 MAD. Zero regrets.",
+  96,
+  12,
+  [
+   [
+    "Yanis B.",
+    "Which stall? Asking for my budget."
+   ]
+  ],
+  "story",
+  0,
+  "gastronomy:center"
+ ],
+ [
+  "f5",
+  "jonas",
+  "agadir",
+  "Mint tea on a terrace in the High Atlas on the road to Agadir. Worth the detour.",
+  142,
+  20,
+  [],
+  "story",
+  0,
+  "atlas_gite:center"
+ ],
+ [
+  "f6",
+  "hannah",
+  "rabat",
+  "Hand-woven rugs in a Rabat medina workshop. Ask to see the dye pots.",
+  74,
+  26,
+  [],
+  "story",
+  0,
+  "argan_coop:left"
+ ],
+ [
+  "f7",
+  "omar",
+  "tanger",
+  "Mint tea at a Kasbah cafe, 10 MAD a glass.",
+  109,
+  30,
+  [
+   [
+    "Giulia M.",
+    "Adding this to my list."
+   ]
+  ],
+  "story",
+  0,
+  "gastronomy:right"
+ ],
+ [
+  "f8",
+  "ben",
+  "fes",
+  "Fes pottery workshop. My bowl took three tries.",
+  88,
+  41,
+  [],
+  "story",
+  0,
+  "argan_coop:right"
+ ],
+ [
+  "f9",
+  "giulia",
+  "casablanca",
+  "Tajine and mint tea in the old medina, 70 MAD. Absolutely worth it.",
+  156,
+  48,
+  [],
+  "story",
+  0,
+  "gastronomy:30% 50%"
+ ],
+ [
+  "f10",
+  "tomas",
+  "meknes",
+  "Golden hour over the kasbah rooftops.",
+  63,
+  55,
+  [],
+  "story",
+  0,
+  "ait_benhaddou:80% 50%"
+ ],
+ [
+  "f11",
+  "sara",
+  "marrakech",
+  "Buy a local SIM at the airport only if you need data on arrival. In town it costs half as much at the Maroc Telecom shop.",
+  58,
+  2,
+  [
+   [
+    "Yanis B.",
+    "Saved, thanks!"
+   ]
+  ],
+  "tip",
+  1
+ ],
+ [
+  "f12",
+  "hye",
+  "fes",
+  "Is it worth hiring a guide for the tanneries, or can I just walk in?",
+  21,
+  6,
+  [
+   [
+    "Elena P.",
+    "Go with a guide the first time, the lanes are confusing."
+   ]
+  ],
+  "question",
+  1
+ ],
+ [
+  "f13",
+  "omar",
+  "tanger",
+  "The ferry queue at the port is long on Fridays. Arrive 90 minutes early.",
+  44,
+  14,
+  [],
+  "warning",
+  1
+ ],
+ [
+  "f_ken_1",
+  "yassine_k",
+  "kenitra",
+  "Sunset at Kasbah Mehdia overlooking Sebou river and the ocean. Hands down one of the most serene viewpoints in Morocco.",
+  142,
+  6,
+  [
+   [
+    "Tarik",
+    "Unreal sunset spot!"
+   ],
+   [
+    "Nadia",
+    "The best view on the coast"
+   ]
+  ],
+  "story",
+  0,
+  "kenitra:kasbah"
+ ],
+ [
+  "f_ken_2",
+  "surf_sam",
+  "kenitra",
+  "Clean 1.5m waves at Mehdia beach right by the jetty this morning. Water warm, vibe super friendly!",
+  89,
+  4,
+  [
+   [
+    "Karim",
+    "Heading there this weekend!"
+   ]
+  ],
+  "story",
+  0,
+  "kenitra:mehdia_beach"
+ ],
+ [
+  "f_ken_3",
+  "chaimae_t",
+  "kenitra",
+  "Fried fish lunch at Port de Pêche Mehdia: 40 MAD for sardines, calamari and fresh tea. Zero tourist markups.",
+  116,
+  7,
+  [
+   [
+    "Mehdi",
+    "The real Moroccan plancha experience"
+   ]
+  ],
+  "story",
+  0,
+  "kenitra:port"
+ ]
+]

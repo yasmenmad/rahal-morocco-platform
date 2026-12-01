@@ -1,0 +1,290 @@
+[
+ [
+  "sara",
+  "Sara L.",
+  "Spain",
+  "marrakech",
+  4,
+  2500,
+  [
+   "Food",
+   "Crafts",
+   "Photography"
+  ],
+  "ES, EN, FR",
+  "duo",
+  "Looking for a duo for a cooking class and Majorelle at sunrise. Happy to share a riad room."
+ ],
+ [
+  "yanis",
+  "Yanis B.",
+  "France",
+  "marrakech",
+  3,
+  1800,
+  [
+   "Culture",
+   "Budget",
+   "Nightlife"
+  ],
+  "FR, AR, EN",
+  "any",
+  "Student on a tight budget, open to a duo or a small group for the Ourika Valley."
+ ],
+ [
+  "lina",
+  "Lina A.",
+  "Morocco",
+  "marrakech",
+  5,
+  2000,
+  [
+   "Languages",
+   "Crafts",
+   "Wellness"
+  ],
+  "AR, FR, EN",
+  "team",
+  "Local guide in training, running a craft and hammam day for a small group."
+ ],
+ [
+  "mei",
+  "Mei T.",
+  "Japan",
+  "chefchaouen",
+  3,
+  2200,
+  [
+   "Photography",
+   "Hiking",
+   "Crafts"
+  ],
+  "JA, EN",
+  "duo",
+  "Blue-city photo walks and the Akchour hike. Early riser."
+ ],
+ [
+  "lukas",
+  "Lukas H.",
+  "Germany",
+  "chefchaouen",
+  5,
+  3500,
+  [
+   "Hiking",
+   "Desert",
+   "Photography"
+  ],
+  "DE, EN",
+  "team",
+  "Building a 4-person Rif trekking team for December."
+ ],
+ [
+  "amina",
+  "Amina K.",
+  "Morocco",
+  "fes",
+  2,
+  1200,
+  [
+   "Culture",
+   "Languages",
+   "Food"
+  ],
+  "AR, FR, EN",
+  "any",
+  "Local student. Can help with Darija and medina navigation, keen to meet visitors."
+ ],
+ [
+  "ben",
+  "Ben C.",
+  "USA",
+  "fes",
+  4,
+  2600,
+  [
+   "Food",
+   "Culture",
+   "Crafts"
+  ],
+  "EN",
+  "duo",
+  "Tannery, ceramics workshop and a street-food tour. Looking for one travel buddy."
+ ],
+ [
+  "diego",
+  "Diego R.",
+  "Brazil",
+  "essaouira",
+  6,
+  4200,
+  [
+   "Surf",
+   "Nightlife",
+   "Food"
+  ],
+  "PT, ES, EN",
+  "team",
+  "Kite and surf crew for Essaouira, two spots open."
+ ],
+ [
+  "elena",
+  "Elena P.",
+  "Spain",
+  "essaouira",
+  3,
+  2400,
+  [
+   "Wellness",
+   "Crafts",
+   "Photography"
+  ],
+  "ES, EN",
+  "duo",
+  "Argan cooperative, yoga on the ramparts and sunsets."
+ ],
+ [
+  "hannah",
+  "Hannah W.",
+  "UK",
+  "rabat",
+  3,
+  3000,
+  [
+   "Culture",
+   "Wellness",
+   "Food"
+  ],
+  "EN, FR",
+  "duo",
+  "Capital weekend: Chellah, the Oudayas and a hammam."
+ ],
+ [
+  "omar",
+  "Omar S.",
+  "Canada",
+  "tanger",
+  4,
+  2800,
+  [
+   "Culture",
+   "Photography",
+   "Food"
+  ],
+  "EN, AR",
+  "any",
+  "Exploring the old Kasbah, Cap Spartel and the Caves of Hercules."
+ ],
+ [
+  "giulia",
+  "Giulia M.",
+  "Italy",
+  "casablanca",
+  2,
+  3200,
+  [
+   "Culture",
+   "Food",
+   "Nightlife"
+  ],
+  "IT, EN, FR",
+  "duo",
+  "Hassan II Mosque tour, then corniche dinners."
+ ],
+ [
+  "jonas",
+  "Jonas V.",
+  "Netherlands",
+  "agadir",
+  7,
+  3800,
+  [
+   "Surf",
+   "Wellness",
+   "Budget"
+  ],
+  "NL, EN",
+  "team",
+  "Taghazout surf camp group with a shared van."
+ ],
+ [
+  "noor",
+  "Noor D.",
+  "Morocco",
+  "agadir",
+  3,
+  1600,
+  [
+   "Surf",
+   "Budget",
+   "Languages"
+  ],
+  "AR, FR, EN",
+  "any",
+  "Weekend from Casablanca, sharing taxis to Taghazout."
+ ],
+ [
+  "hye",
+  "Hye-jin P.",
+  "Korea",
+  "ouarzazate",
+  4,
+  3000,
+  [
+   "Desert",
+   "Photography",
+   "Culture"
+  ],
+  "KO, EN",
+  "duo",
+  "Film kasbahs and a Draa Valley 4x4 day."
+ ],
+ [
+  "tomas",
+  "Tomas G.",
+  "Argentina",
+  "meknes",
+  3,
+  1500,
+  [
+   "Culture",
+   "Budget",
+   "Languages"
+  ],
+  "ES, EN",
+  "any",
+  "Imperial cities route: Meknes, Volubilis and Moulay Idriss."
+ ],
+ [
+  "yassine_k",
+  "Yassine K.",
+  "Morocco",
+  "kenitra",
+  3,
+  1800,
+  [
+   "Surfing",
+   "Photography",
+   "Seafood"
+  ],
+  "AR, FR, EN",
+  "duo",
+  "Kenitra local & surfer. Happy to guide fellow travelers to Mehdia breaks, Kasbah sunset, and Port de Pêche grills."
+ ],
+ [
+  "chaimae_t",
+  "Chaimae T.",
+  "Morocco",
+  "kenitra",
+  2,
+  1200,
+  [
+   "Birdwatching",
+   "Eco-tourism",
+   "Nature"
+  ],
+  "AR, FR, EN",
+  "group",
+  "Environmental biology student at Ibn Tofail University. Love Sidi Boughaba birding trails and Sebou river history."
+ ]
+]

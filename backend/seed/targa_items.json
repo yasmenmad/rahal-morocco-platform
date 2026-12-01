@@ -1,0 +1,93 @@
+[
+ {
+  "id": "t1",
+  "category": "restaurants",
+  "badge": "FAMILY TABLE",
+  "title": "Dar Zellij Saffron & Preserved Lemon Tajine",
+  "city": "Marrakech • Medina",
+  "priceMad": 185,
+  "rating": "4.94",
+  "verified": "Organic Farm-to-Table • 0% Commission",
+  "image": "/assets/targa/42baaf6201.jpg",
+  "fallbackBg": "from-stone-700 to-stone-900",
+  "desc": "Slow-cooked clay pot tajine over olive wood embers with Taliouine saffron and rooftop Atlas views."
+ },
+ {
+  "id": "t2",
+  "category": "riads",
+  "badge": "ECO-GITE",
+  "title": "Kasbah Toubkal High Atlas Sanctuary",
+  "city": "Imlil • High Atlas",
+  "priceMad": 890,
+  "rating": "4.97",
+  "verified": "Safe Refuge Certified • Amazigh Host",
+  "image": "/assets/targa/4306bba3aa.jpg",
+  "fallbackBg": "from-stone-700 to-stone-900",
+  "desc": "Stone-and-cedar mountain sanctuary with panoramic Toubkal peaks and licensed mountain guides."
+ },
+ {
+  "id": "t3",
+  "category": "riads",
+  "badge": "HERITAGE RIAD",
+  "title": "Riad Blue Pearl Courtyard & Terraces",
+  "city": "Chefchaouen • Medina",
+  "priceMad": 740,
+  "rating": "4.89",
+  "verified": "24/7 Escort Protocol • Restored Cedar",
+  "image": "/assets/targa/c316a2e086.jpg",
+  "fallbackBg": "from-stone-700 to-stone-900",
+  "desc": "Hand-painted cobalt archways, cedarwood ceilings, and homemade Rif mountain breakfast on the terrace."
+ },
+ {
+  "id": "t4",
+  "category": "cooperatives",
+  "badge": "COOPERATIVE",
+  "title": "Tighanimine Women Argan & Amlou Guild",
+  "city": "Essaouira • Atlantic Belt",
+  "priceMad": 140,
+  "rating": "4.99",
+  "verified": "IGP Certified • 100% Direct to Artisans",
+  "image": "/assets/targa/bec812b299.jpg",
+  "fallbackBg": "from-stone-700 to-stone-900",
+  "desc": "Cold-pressed culinary and cosmetic argan oil extraction demonstration with roasted almond Amlou tasting."
+ },
+ {
+  "id": "t_ken_1",
+  "category": "activities",
+  "badge": "SURF & SPORT",
+  "title": "Mehdia Surf Club Board Hire & Sunset Session",
+  "city": "Kenitra • Mehdia Beach",
+  "priceMad": 80,
+  "rating": "4.95",
+  "verified": "Certified Instructors • Zero Hidden Fees",
+  "image": "/assets/targa/bec812b299.jpg",
+  "fallbackBg": "from-teal-800 to-slate-900",
+  "desc": "Direct beachfront surfboard and wetsuit rental at Morocco historical surf birthplace, right next to the Mehdia jetty."
+ },
+ {
+  "id": "t_ken_2",
+  "category": "restaurants",
+  "badge": "FISHERMAN DIRECT",
+  "title": "Port de Pêche Mehdia Fresh Sardine Plancha Feast",
+  "city": "Kenitra • Mehdia Port",
+  "priceMad": 65,
+  "rating": "4.88",
+  "verified": "Daily Ocean Haul • Fair Local Price",
+  "image": "/assets/targa/4306bba3aa.jpg",
+  "fallbackBg": "from-amber-800 to-stone-900",
+  "desc": "Generous platter of fresh sardines, calamari, and sole grilled with cumin, sea salt, and homemade chermoula bread."
+ },
+ {
+  "id": "t_ken_3",
+  "category": "lifestyle",
+  "badge": "PANORAMIC TERRACE",
+  "title": "Le Continental Panoramic Mehdia Oceanfront Tea",
+  "city": "Kenitra • Front de Mer",
+  "priceMad": 35,
+  "rating": "4.82",
+  "verified": "Verified Menu • Prime Sunset Angle",
+  "image": "/assets/targa/c316a2e086.jpg",
+  "fallbackBg": "from-emerald-900 to-stone-900",
+  "desc": "Social-media famous ocean terrace table facing the sunset, with fresh Moroccan mint tea, pine nuts, and harcha."
+ }
+]

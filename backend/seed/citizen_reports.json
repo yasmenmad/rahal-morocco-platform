@@ -1,0 +1,20 @@
+[
+ {
+  "id": "r1",
+  "user": "Salma B. (Verified Municipal Liaison)",
+  "city": "Marrakech",
+  "location": "Rue Riad Zitoun el Jdid",
+  "level": "safe",
+  "time": "11m ago",
+  "note": "Solar LED lanterns operating at 100% luminosity along the entire pedestrian spine. Brigade Touristique unit active."
+ },
+ {
+  "id": "r2",
+  "user": "Marc & Claire (Verified Travelers)",
+  "city": "Fes",
+  "location": "Chouara Tannery North Approach",
+  "level": "caution",
+  "time": "34m ago",
+  "note": "High afternoon group density. Follow municipal blue directional plaques directly to the cooperative terrace."
+ }
+]
